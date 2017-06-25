@@ -63,4 +63,4 @@ viakiba@gmail.com
 
 ![个人信息更改](https://github.com/viakiba/karanotes/blob/master/otherreadme/ios%E7%AB%AF%20%E5%8E%9F%E5%9E%8B%E5%9B%BE/%E4%B8%AA%E4%BA%BA%E4%BF%A1%E6%81%AF%E6%9B%B4%E6%94%B9.png)
 
-[我的-更多](https://github.com/viakiba/karanotes/blob/master/otherreadme/ios%E7%AB%AF%20%E5%8E%9F%E5%9E%8B%E5%9B%BE/%E6%88%91%E7%9A%84-%E6%9B%B4%E5%A4%9A.png)
+![我的-更多](https://github.com/viakiba/karanotes/blob/master/otherreadme/ios%E7%AB%AF%20%E5%8E%9F%E5%9E%8B%E5%9B%BE/%E6%88%91%E7%9A%84-%E6%9B%B4%E5%A4%9A.png)
