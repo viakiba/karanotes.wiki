@@ -59,12 +59,8 @@ viakiba@gmail.com
 
 ### 原型图展示
 
-[文件夹位置](https://github.com/viakiba/karanotes/tree/master/otherreadme/ios%E7%AB%AF%20%E5%8E%9F%E5%9E%8B%E5%9B%BE)
+[全部图片请点击本链接至存放的文件夹位置](https://github.com/viakiba/karanotes/tree/master/otherreadme/ios%E7%AB%AF%20%E5%8E%9F%E5%9E%8B%E5%9B%BE)
 
 ![个人信息更改](https://github.com/viakiba/karanotes/blob/master/otherreadme/ios%E7%AB%AF%20%E5%8E%9F%E5%9E%8B%E5%9B%BE/%E4%B8%AA%E4%BA%BA%E4%BF%A1%E6%81%AF%E6%9B%B4%E6%94%B9.png)
 
-![关注](https://github.com/viakiba/karanotes/blob/master/otherreadme/ios%E7%AB%AF%20%E5%8E%9F%E5%9E%8B%E5%9B%BE/%E5%85%B3%E6%B3%A8%402x.png)
-
-![关注消息](https://github.com/viakiba/karanotes/blob/master/otherreadme/ios%E7%AB%AF%20%E5%8E%9F%E5%9E%8B%E5%9B%BE/%E5%85%B3%E6%B3%A8%E6%B6%88%E6%81%AF.png)
-
-##### 等。。。。。。。
+[我的-更多](https://github.com/viakiba/karanotes/blob/master/otherreadme/ios%E7%AB%AF%20%E5%8E%9F%E5%9E%8B%E5%9B%BE/%E6%88%91%E7%9A%84-%E6%9B%B4%E5%A4%9A.png)
