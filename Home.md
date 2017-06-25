@@ -56,3 +56,8 @@
 
 ### 联系
 viakiba@gmail.com
+
+### 原型图展示
+![个人信息更改](https://github.com/viakiba/karanotes/blob/master/otherreadme/ios%E7%AB%AF%20%E5%8E%9F%E5%9E%8B%E5%9B%BE/%E4%B8%AA%E4%BA%BA%E4%BF%A1%E6%81%AF%E6%9B%B4%E6%94%B9.png)
+
+![关注](https://github.com/viakiba/karanotes/blob/master/otherreadme/ios%E7%AB%AF%20%E5%8E%9F%E5%9E%8B%E5%9B%BE/%E5%85%B3%E6%B3%A8%402x.png)
